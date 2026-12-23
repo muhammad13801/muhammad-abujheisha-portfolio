@@ -1,5 +1,4 @@
 
-import { defineConfig, globalIgnores } from "eslint/config";
 import { FlatCompat } from "@eslint/eslintrc";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -10,15 +9,19 @@ const compat = new FlatCompat({
   baseDirectory: dirname,
 });
 
-export default defineConfig([
+const eslintConfig = [
   ...compat.extends(
     "next/core-web-vitals",
     "next/typescript"
   ),
-  globalIgnores([
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-  ]),
-]);
+  {
+    ignores: [
+      ".next/**",
+      "out/**",
+      "build/**",
+      "next-env.d.ts",
+    ],
+  },
+];
+
+export default eslintConfig;
