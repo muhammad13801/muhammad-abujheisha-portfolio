@@ -255,6 +255,14 @@ export default function Home() {
                 {educationAndCertificates[0].period}
               </p>
               <span>{educationAndCertificates[0].detail}</span>
+                <a
+                  className="text-link"
+                  href="https://drive.google.com/file/d/1jAJ5Z1A7sjjinPJzMbmJu9u29szL_7BT/view"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View certificate <ArrowUpRight size={15} />
+                </a>
             </div>
             <span className="certificate-hours">
               60 <small>HOURS</small>
